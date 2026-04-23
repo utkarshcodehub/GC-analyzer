@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+matplotlib
+seaborn
+wordcloud
+requests
+fpdf2
